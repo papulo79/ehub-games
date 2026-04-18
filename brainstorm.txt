@@ -1,0 +1,11 @@
+Plataforma HTML/JS/CSS de juegos para uno o varios jugadores.
+- 3 en raya, piedra papel o tijera, hundir la flota, pictionary, telefono roto, etc.
+- Han de ser responsive, poder jugarse en el móvil.
+- Multijugador con código de sala.
+- Pantalla de selección de juegos.
+- Menú principal de cada juego con las opciones (solo/multi) y una explicación del juego y como jugar.
+- Stack basado en phaser (javascript, version 4) y tailwind para los estilos.
+- La documentación de phaser está en https://docs.phaser.io/api-documentation/api-documentation
+- Usa la versión de tailwind 4.2
+- Habrá una página de primer nivel con el selector de juegos, y luego cada juego será una carpeta en el proyecto.
+- Simple de mantener.
